@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class VersionPersonal_AdivinaNumero {
+public class VersionPersonalAdivinaNumero {
     
     //Creación de Scanner y variable del número que ingresa el usuario:
     static Scanner sc = new Scanner (System.in);
